@@ -302,25 +302,5 @@ Potential enhancements to further improve model performance:
 - All features are normalized/scaled in the original dataset
 - The best model is automatically selected and saved as `house_price_model.pkl`
 
-## 🤝 Contributing
-
-This is a learning project. Feel free to:
-- Fork the repository
-- Experiment with different models
-- Add new features
-- Improve visualizations
-- Share your results!
-
-## 📄 License
-
-This project is for educational purposes.
-
-## 👤 Author
-
-Machine Learning Project - House Price Prediction
-
----
-
-**Happy Learning! 🎉**
 
 For detailed explanations of each phase, see `PROJECT_EXPLANATION.md`
