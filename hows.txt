@@ -1,0 +1,22 @@
+PROJECT 2: House Price Prediction (ML)
+
+Tech: Pandas, Scikit-learn, Jupyter
+
+Steps:
+□ Install Jupyter: pip install jupyter pandas scikit-learn matplotlib
+□ Start Jupyter: jupyter notebook
+□ Load dataset (Boston Housing or California Housing)
+□ Explore data: df.head(), df.info(), df.describe()
+□ Visualize data: Create plots
+□ Split data: train_test_split()
+□ Train model: LinearRegression()
+□ Evaluate: Calculate R² and MSE
+□ Save model: joblib.dump()
+□ Create README with results
+□ Push to GitHub
+
+Commands Needed:
+- pip install jupyter pandas scikit-learn matplotlib
+- jupyter notebook
+- python script.py
+
